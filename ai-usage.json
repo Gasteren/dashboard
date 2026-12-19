@@ -1,0 +1,30 @@
+[
+  {
+    "at": "2026-12-19T02:29:04.216Z",
+    "calls": 4,
+    "failedCalls": 0,
+    "summaries": 60,
+    "inputTokens": 103116,
+    "outputTokens": 3856,
+    "aiUnits": 1.1277,
+    "estimatedCredits": 1.224,
+    "unknownUsageCalls": 0,
+    "models": [
+      "gpt-6-luna"
+    ]
+  },
+  {
+    "at": "2026-12-19T08:19:02.762Z",
+    "calls": 3,
+    "failedCalls": 0,
+    "summaries": 39,
+    "inputTokens": 76534,
+    "outputTokens": 2456,
+    "aiUnits": 0.8434,
+    "estimatedCredits": 0.8881,
+    "unknownUsageCalls": 0,
+    "models": [
+      "gpt-6-luna"
+    ]
+  }
+]

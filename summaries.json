@@ -1,0 +1,695 @@
+{
+  "859635185329fc5e": {
+    "headline": "See time left to level up",
+    "summary": "Players can choose to show the estimated time until their next level as the mini tracker’s main number. The time spent on the current level is still available in the tooltip and window.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "72a60f669cb698d6": {
+    "headline": "Get a warning about older game files",
+    "summary": "Players will see a warning before launch if some game programs are older than the Steam version. It explains how to ask Steam to check and repair the game files.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "fd370aef0c96c568": {
+    "headline": "Guild sharing now works",
+    "summary": "Guildmates who use the add-on can now share player details with each other. Shared details wait for approval or are added automatically, depending on each player’s settings.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "ca2da603fe59608e": {
+    "headline": "Recent pace stays steady while paused",
+    "summary": "The last-10-minutes pace no longer climbs while a player is paused. It stands still during the pause and continues when leveling resumes.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "f3a2f60ebba002f1": {
+    "headline": "Whisper safely and track vote kicks",
+    "summary": "Players can write whispers in a small add-on message box, and vote kicks are now recorded in player history. In activities where add-ons can’t send chat, the box tells players to use the game’s chat instead.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "8dbf34c9f4949cbf": {
+    "headline": "Avoid errors from hidden chat messages",
+    "summary": "The add-on now leaves chat messages alone when the game hides who sent them or what they say. Players should no longer see an error from these messages during chat restrictions.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "99a607d28d0f44cc": {
+    "headline": "Pause time when you’re not leveling",
+    "summary": "Players can pause the level timer while waiting, crafting or doing other activities that aren’t leveling. The add-on keeps paused time separate, and leveling-related times and estimates count only active leveling time.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "5c7dedf662132f96": {
+    "headline": "Track kills, quests and leveling pace",
+    "summary": "Players can see how much experience came from kills, quests and other sources, plus estimates for kills or quests needed to level. The add-on also shows recent experience and kill pace.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "87d133f4c3fa56fb": {
+    "headline": "A new Twitch reward to track",
+    "summary": "Players can see the Cuddly Seafoam Grrgle housing decor campaign in the add-on on the retail game. The reward is earned by watching four hours of World of Warcraft streams during the campaign dates.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "2b600f3ed8973396": {
+    "headline": "Key bindings included in the download",
+    "summary": "The CurseForge download now includes the key bindings for both screenshot types. Players can find them under Keybindings > AddOns.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "4cf74b361f9946a1": {
+    "headline": "A new patch version label",
+    "summary": "The add-on’s release is labeled for the latest game patch. Players won’t notice a difference in how it works.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "e9f2de1efa57f3bc": {
+    "headline": "A new patch version label",
+    "summary": "The add-on’s release is labeled for the latest game patch. Players won’t notice a difference in how it works.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "4fa54fc7ef0f96ab": {
+    "headline": "A new patch version label",
+    "summary": "The add-on’s release is labeled for the latest game patch. Players won’t notice a difference in how it works.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "810a3aea37b5be3d": {
+    "headline": "Support for the latest game patch",
+    "summary": "The add-on is now marked as compatible with the latest retail patch. Players using that patch should see the correct compatibility label when the add-on is published.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "97acf89f572d9bb3": {
+    "headline": "Future uploads include the patch label",
+    "summary": "Future add-on uploads will be labeled for the latest retail patch. This change only affects publishing; it doesn’t change the current add-ons, so players won’t notice a difference yet.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "04a52dd808ff9e41": {
+    "headline": "Ready for WoW patch 12.1.7",
+    "summary": "The add-on is now marked as compatible with WoW patch 12.1.7 while remaining compatible with 12.1.5. Players on the new patch can keep using its shrine map markers.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "c5d7c74fc61734aa": {
+    "headline": "Ready for WoW patch 12.1.7",
+    "summary": "The add-on is now marked as compatible with WoW patch 12.1.7 while keeping support for 12.1.5 and WoW: Forever. Players on the new patch can continue tracking reputations, blacklists and encounters.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "45ff77403666c462": {
+    "headline": "Ready for WoW patch 12.1.7",
+    "summary": "The add-on is now marked as compatible with WoW patch 12.1.7 while remaining compatible with 12.1.5. Players on the new patch can keep seeing the teleport locations on their maps.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "d0d4fa7150b4c853": {
+    "headline": "Ready for WoW patch 12.1.7",
+    "summary": "The add-on is now marked as compatible with WoW patch 12.1.7 while keeping support for 12.1.5 and WoW: Forever. Players on the new patch can continue checking Twitch Drops in-game.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "7a1a1a8989b8628d": {
+    "headline": "Upload listing includes patch 12.1.7",
+    "summary": "The automatic upload listing now includes WoW patch 12.1.7. The add-on itself is unchanged, so players won't notice a difference.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "de50f284c5801bdd": {
+    "headline": "Ready for WoW patch 12.1.7",
+    "summary": "The add-on is now marked as compatible with WoW patch 12.1.7 while remaining compatible with 12.1.5. Players on the new patch can keep seeing the teleport locations on their maps.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "213fc6d864b1c50a": {
+    "headline": "Ready for WoW patch 12.1.7",
+    "summary": "The add-on is now marked as compatible with WoW patch 12.1.7 while remaining compatible with 12.1.5. Players on the new patch can keep seeing the jetpack locations on their maps.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "5427334792718c6e": {
+    "headline": "Ready for WoW patch 12.1.7",
+    "summary": "The add-on is now marked as compatible with WoW patch 12.1.7 while keeping support for 12.1.5 and WoW: Forever. Players on the new patch can continue tracking their fishing catches.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "f3eb34e24300e706": {
+    "headline": "Ready for WoW patch 12.1.7",
+    "summary": "The add-on is now marked as compatible with WoW patch 12.1.7 while keeping support for existing game versions. Players on the new patch can continue hearing its level-up sound.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "36f3c6d400ce75af": {
+    "headline": "Ready for WoW patch 12.1.7",
+    "summary": "The add-on is now marked as compatible with WoW patch 12.1.7 while keeping support for existing game versions. Players on the new patch can continue using it as before.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "5472a049ebb3466b": {
+    "headline": "Ready for WoW patch 12.1.7",
+    "summary": "The add-on is now marked as compatible with WoW patch 12.1.7 while keeping support for existing game versions. Players on the new patch can continue sorting fishing gear into its own section.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "6a6e0a56eb82c357": {
+    "headline": "Ready for WoW patch 12.1.7",
+    "summary": "The add-on is now marked as compatible with WoW patch 12.1.7 while remaining compatible with 12.1.5. Players on the new patch can continue using it to track deaths in delves.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "4cf0692fe35900ab": {
+    "headline": "Restored WoW: Forever level times",
+    "summary": "A fix helps WoW: Forever characters find their earlier level-time records again after a game update changed how their names and realms are reported. The next time you log in on a character, the add-on reconnects the earlier times to that character.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "c816b3c51bbea7b0": {
+    "headline": "A simpler RepKeeper setup",
+    "summary": "A new guided setup walks players through the main settings, and can be skipped or run again later. Players can also choose whether the add-on automatically adds people from their groups to the list.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "59603f57cc989f6c": {
+    "headline": "One group-wide congratulation",
+    "summary": "When several group members earn an achievement or level up around the same time, players will now get one congratulatory message instead of one for each person. The add-on also adds a safety check for an in-game error.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "4a1dc786a8eab5cb": {
+    "headline": "Chat messages no longer cause errors",
+    "summary": "Players should no longer see an error when the add-on encounters hidden chat messages. Achievement and level-up messages from group members can now trigger the intended responses.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "1e161b02f9bf34a4": {
+    "headline": "Prevent errors when casting in combat",
+    "summary": "Players should no longer see an error when casting spells at restricted targets in combat. Fishing spell detection also skips information the game hides from the add-on.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "a47ad8b856c92316": {
+    "headline": "Clean up release notes",
+    "summary": "The automatic CurseForge upload now leaves co-author and sign-off lines out of its release notes. Players will not notice a difference in the add-on itself.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "6b12a8c8853b3b64": {
+    "headline": "Clean up release notes",
+    "summary": "Automatic CurseForge uploads now leave co-author and sign-off lines out of their release notes. Players will not notice a difference in the add-ons themselves.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "ad4bcd633d736b94": {
+    "headline": "A redesigned RepKeeper window",
+    "summary": "Players will find a new window with tabs for players, groups and options. It adds search and filters, easier ratings and notes, group history, tag tools and new appearance settings.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "f7821d8de0a93f93": {
+    "headline": "Update the displayed author",
+    "summary": "The add-on now shows updated author information in its listing. Its behavior in the game is unchanged.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "3a4d6c67dd5a6bad": {
+    "headline": "Update the displayed author",
+    "summary": "The add-on now shows updated author information in its listing. Its behavior in the game is unchanged.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "4f4ccf3a6fea2e42": {
+    "headline": "Update the displayed author",
+    "summary": "The add-on now shows updated author information in its listing. Its behavior in the game is unchanged.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "fe2e48b284ccc7ed": {
+    "headline": "Update the displayed author",
+    "summary": "The add-on now shows updated author information in its listing. Its behavior in the game is unchanged.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "c74ef1d81d19f4b7": {
+    "headline": "Update the displayed author",
+    "summary": "The add-on now shows updated author information in its listing. Its behavior in the game is unchanged.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "6d9bee6e7907671f": {
+    "headline": "Update the displayed author",
+    "summary": "The add-on now shows updated author information in its listing. Its behavior in the game is unchanged.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "2ebf0b3b3599a32d": {
+    "headline": "Update the displayed author",
+    "summary": "The add-on now shows updated author information in its listing. Its behavior in the game is unchanged.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "fcebbbce1108227e": {
+    "headline": "Update the displayed author",
+    "summary": "The add-on now shows updated author information in its listing. Its behavior in the game is unchanged.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "f7ffff9f6eb624f0": {
+    "headline": "Update the displayed author",
+    "summary": "The add-on now shows updated author information in its listing. Its behavior in the game is unchanged.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "cb22f3237f055934": {
+    "headline": "Update the displayed author",
+    "summary": "The add-on now shows updated author information in its listing. Its behavior in the game is unchanged.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "1f65add02960b1cf": {
+    "headline": "Updated add-on author details",
+    "summary": "The add-on’s author information was updated. Players won’t notice a difference in the game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "49c1fcd56c52abea": {
+    "headline": "Updated add-on author details",
+    "summary": "The add-on’s author information was updated, and a new build was published. Players won’t notice a difference in the game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "f9180acc2da93885": {
+    "headline": "Updated add-on author details",
+    "summary": "The add-on’s author information was updated, and a new build was published. Players won’t notice a difference in the game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "3e1488e6497aeba7": {
+    "headline": "Updated add-on author details",
+    "summary": "The add-on’s author information was updated, and a new build was published. Players won’t notice a difference in the game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "7c5c8ca8c86671aa": {
+    "headline": "Updated add-on author details",
+    "summary": "The add-on’s author information was updated. Players won’t notice a difference in the game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "89819c9715a85a6c": {
+    "headline": "Low-level whispers are filtered correctly",
+    "summary": "Players using the low-level whisper filter will now have messages from qualifying players blocked, even when those players aren’t nearby or in their group.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "37049acaa4f3d4a8": {
+    "headline": "New Twitch drop for WoW Forever",
+    "summary": "Players on WoW Forever can now see the Pouch of Violet Dust drop in the add-on. It also correctly recognizes the WoW Forever game client.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "678c6f88de97c005": {
+    "headline": "Fixed an Options screen error",
+    "summary": "The add-on’s settings now use a separate page, avoiding an error when players search the game’s settings on WoW Forever.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "8a0d7e995304ed43": {
+    "headline": "Improved chart labels",
+    "summary": "Visitors to the website will see larger, easier-to-read activity chart labels and clearer wording for line totals.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "a5cbfd5533af1907": {
+    "headline": "Launched the projects dashboard",
+    "summary": "Visitors can explore project information, recent updates, activity, and links on the new website. The site is updated automatically behind the scenes.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "f5c1db24678a9c27": {
+    "headline": "Set up the dashboard project",
+    "summary": "The project was first set up. This was behind-the-scenes work; visitors won’t notice a change yet.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "bfd75e4ba161e59a": {
+    "headline": "A new look for level tracking",
+    "summary": "Players get a redesigned window with four pages, four visual styles, and a size control. Level times now follow the game’s play-time clock, and the add-on supports both Midnight and WoW Forever.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "1b50548349a47f51": {
+    "headline": "Updated the screenshot camera icon",
+    "summary": "The add-on’s camera icon was changed so it can appear in the WoW Forever add-on list. Players won’t notice a change while taking screenshots.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "1c0f53faeb266b98": {
+    "headline": "Secured automatic add-on uploads",
+    "summary": "The automatic upload process now uses a fixed release of its upload tool. This is behind-the-scenes upkeep; players won’t notice a difference.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "a89be1cfecb1b4fc": {
+    "headline": "Secured automatic add-on uploads",
+    "summary": "The automatic upload process now uses a fixed release of its upload tool. This is behind-the-scenes upkeep; players won’t notice a difference.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T02:29:04.216Z"
+  },
+  "7a71679cbb892821": {
+    "headline": "Returning to the title screen works again",
+    "summary": "Players can now return to the title screen or collection menu without getting stuck on an endless loading screen.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "7e6f830583f70abf": {
+    "headline": "Azeroth now slowly spins",
+    "summary": "Players will see a slowly spinning Azeroth instead of the galaxy background. Any saved galaxy setting switches to Azeroth automatically.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "c540d3fd9a6922b4": {
+    "headline": "A simpler AFK sky",
+    "summary": "The AFK screen no longer shows creatures flying across it or Azeroth’s moons. The author credit also changed; players will notice the simpler sky.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "0cc9f7d947408990": {
+    "headline": "Updated for Midnight and WoW Forever",
+    "summary": "The add-on was rewritten for Midnight and WoW Forever, with several background choices and a refreshed AFK screen for players.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "229bd7052d1edfbe": {
+    "headline": "Added a support badge",
+    "summary": "The project’s read-me page now includes a badge for people who want to support its creator. Add-on users won’t notice a change in-game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "129a500dd8f42534": {
+    "headline": "Shortened the read-me page",
+    "summary": "The project’s read-me page no longer includes its license section. Add-on users won’t notice a change in-game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "0130c1d2d3ef6c4b": {
+    "headline": "Refreshed the read-me page",
+    "summary": "The read-me page now has updated compatibility details and less information about older versions. Add-on users won’t notice a change in-game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "413d30e24b0ba62e": {
+    "headline": "Added an installation link",
+    "summary": "The read-me page now links directly to the add-on’s download page. Add-on users won’t notice a change in-game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "0583ba53820b7930": {
+    "headline": "Fishing filter loads again",
+    "summary": "Players using the add-on will see its fishing filter load in-game again, including the corrected fishing hat entry.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "4ec84bb3febd5460": {
+    "headline": "Add-on version number reset",
+    "summary": "The add-on’s own version number now starts at 1.0.0. Players won’t notice a change in-game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "d280cf097f7e3bfa": {
+    "headline": "Add-on version number reset",
+    "summary": "The add-on’s own version number now starts at 1.0.0. Players won’t notice a change in-game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "2998cceda5994d1c": {
+    "headline": "Add-on version number reset",
+    "summary": "The add-on’s own version number now starts at 1.0.0. Players won’t notice a change in-game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "429de30d6165b9ba": {
+    "headline": "Add-on version number reset",
+    "summary": "The add-on’s own version number now starts at 1.0.0. Players won’t notice a change in-game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "7fb7051591f5749a": {
+    "headline": "Add-on version number reset",
+    "summary": "The add-on’s own version number now starts at 1.0.0. Players won’t notice a change in-game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "5b51a0fdaeabefc2": {
+    "headline": "Add-on version number reset",
+    "summary": "The add-on’s own version number now starts at 1.0.0. Players won’t notice a change in-game.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "3a40774148296ac1": {
+    "headline": "Addon version reset",
+    "summary": "The add-on’s version number is now 1.0.0. Players won’t notice a change in how it works.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "7d417368375e94b7": {
+    "headline": "Addon version reset",
+    "summary": "The add-on’s version number is now 1.0.0. Players won’t notice a change in how it works.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "a40d35d8e49457c6": {
+    "headline": "Addon version reset",
+    "summary": "The add-on’s version number is now 1.0.0. Players won’t notice a change in how it works.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "fca32851302943f1": {
+    "headline": "Addon version reset",
+    "summary": "The add-on’s version number is now 1.0.0. Players won’t notice a change in how it works.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "a1f5d267069f3571": {
+    "headline": "Addon version reset",
+    "summary": "The add-on’s version number is now 1.0.0. Players won’t notice a change in how it works.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "274afa0550789be0": {
+    "headline": "Version display stays in sync",
+    "summary": "The add-on now gets its displayed version from its own version details, which are set to 1.0.0. Players may see the updated version in exports and help.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "0694e3a4bc28707d": {
+    "headline": "Addon version reset",
+    "summary": "The add-on’s version number is now 1.0.0. Players won’t notice a change in how it works.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "d85c52b94f7d95e5": {
+    "headline": "Version display stays in sync",
+    "summary": "The add-on now gets the version shown in its bag-filter description from its own version details, set to 1.0.0. Players will see the updated label.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "8d8655e502c60d56": {
+    "headline": "Addon version reset",
+    "summary": "The add-on’s version number is now 1.0.0. Players may see the updated version in the title bar and debug message; its features are unchanged.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "192b42a82d7ef4d1": {
+    "headline": "Reports now use a relay",
+    "summary": "Bug, crash and session reports are now sent through an automatic relay to the maintainer’s Discord. Players using the reporting features may notice this change.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "8f7e0c6c4d9da99a": {
+    "headline": "Developer guidance removed",
+    "summary": "The website’s instructions for building and testing the project were removed. Players won’t notice a difference.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "8c9140fe7e1f0dc5": {
+    "headline": "Play at higher frame rates",
+    "summary": "The hotfix no longer limits the game to 60 frames per second or forces a 60 Hz display setting. Players can use their chosen frame rate and refresh rate; the project’s download and website instructions were also streamlined.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "bcbb1c02777ede89": {
+    "headline": "Fewer messages during play",
+    "summary": "Players will see important notices, while details handled automatically are no longer shown by default. These details are still available in reports and can be turned on in settings.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "de87130ff157670d": {
+    "headline": "Players can report game problems",
+    "summary": "Players can open a report form with a screenshot and details about the game, then send it to the maintainer or save it for a website report. Crash and freeze reports can also be sent automatically when set up.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "b76e26e305487733": {
+    "headline": "Sound loss handled better",
+    "summary": "The hotfix now handles the game losing its sound output. Players may notice restored sound and fewer stuck loading screens when an audio device disconnects.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "bdf43700019fd7a8": {
+    "headline": "Hotfix version 1.1.0",
+    "summary": "The hotfix now includes a fix for the game's endless loading screen. Players affected by this problem should notice the difference.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "d63080bb72722cee": {
+    "headline": "Fix for endless loading screens",
+    "summary": "The hotfix can now recover when an area gets stuck loading because of a sound that never finishes. Players affected by this issue should be able to continue playing.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "49c9de4dbf167202": {
+    "headline": "Save a snapshot of frozen games",
+    "summary": "When the game freezes, the hotfix now saves a snapshot before closing it. This helps with diagnosing freezes; players won't notice a change during normal play.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "d663737ae20c98d0": {
+    "headline": "Fix for quitting the game",
+    "summary": "The hotfix now avoids a crash or freeze that could happen when quitting. It also adds tools for examining crash reports; players will notice the change when they quit the game.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "9495393c825cb64e": {
+    "headline": "The hotfix is available",
+    "summary": "The project introduces a hotfix with save backups and repair, crash and freeze protections, and setup and restore tools. Players using it can also get smoother gameplay and help diagnosing crashes.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "d41ffd5b28dbbbb4": {
+    "headline": "A new screenshot experience",
+    "summary": "The add-on has been rebuilt with screenshot overlays, clean character cards, settings, countdowns, and per-character notes. Players will notice new ways to customize and take screenshots.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "6efd8cf5ab344763": {
+    "headline": "Get alerts when fetching fails",
+    "summary": "The project can now report repeated data-fetching problems to an alert service, which can send an email. This is behind-the-scenes upkeep; website visitors won't notice a difference.",
+    "impact": "behind-the-scenes",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "088d9f82018f72b1": {
+    "headline": "Keep website data up to date",
+    "summary": "The project now fetches add-on statistics and recent activity on its server instead of relying on the old scheduled process. Website visitors will see the data continue to update without that process.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  },
+  "db987a26caf910ea": {
+    "headline": "A refreshed website with live data",
+    "summary": "The website has a new look, and visitors can see current add-on statistics and recent activity. Moving the site and changing how its data is supplied are behind-the-scenes; the updated design and live information are what visitors will notice.",
+    "impact": "visible",
+    "model": "gpt-6-luna",
+    "at": "2026-12-19T08:19:02.761Z"
+  }
+}
