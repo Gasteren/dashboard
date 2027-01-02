@@ -1,0 +1,86 @@
+[
+  {
+    "at": "2026-12-19T02:29:04.216Z",
+    "calls": 4,
+    "failedCalls": 0,
+    "summaries": 60,
+    "inputTokens": 103116,
+    "outputTokens": 3856,
+    "aiUnits": 1.1277,
+    "estimatedCredits": 1.224,
+    "unknownUsageCalls": 0,
+    "models": [
+      "gpt-6-luna"
+    ]
+  },
+  {
+    "at": "2026-12-19T08:19:02.762Z",
+    "calls": 3,
+    "failedCalls": 0,
+    "summaries": 39,
+    "inputTokens": 76534,
+    "outputTokens": 2456,
+    "aiUnits": 0.8434,
+    "estimatedCredits": 0.8881,
+    "unknownUsageCalls": 0,
+    "models": [
+      "gpt-6-luna"
+    ]
+  },
+  {
+    "at": "2026-12-19T19:11:55.073Z",
+    "calls": 4,
+    "failedCalls": 0,
+    "summaries": 60,
+    "inputTokens": 83728,
+    "outputTokens": 3625,
+    "aiUnits": 0.8738,
+    "estimatedCredits": 1.0185,
+    "unknownUsageCalls": 0,
+    "models": [
+      "gpt-6-luna"
+    ]
+  },
+  {
+    "at": "2026-12-19T22:23:00.247Z",
+    "calls": 4,
+    "failedCalls": 0,
+    "summaries": 60,
+    "inputTokens": 81531,
+    "outputTokens": 3514,
+    "aiUnits": 0.8408,
+    "estimatedCredits": 0.991,
+    "unknownUsageCalls": 0,
+    "models": [
+      "gpt-6-luna"
+    ]
+  },
+  {
+    "at": "2026-12-20T01:16:41.718Z",
+    "calls": 1,
+    "failedCalls": 0,
+    "summaries": 10,
+    "inputTokens": 19821,
+    "outputTokens": 875,
+    "aiUnits": 0.2915,
+    "estimatedCredits": 0.242,
+    "unknownUsageCalls": 0,
+    "models": [
+      "gpt-6-luna"
+    ]
+  },
+  {
+    "at": "2026-12-20T06:40:13.507Z",
+    "calls": 1,
+    "failedCalls": 0,
+    "summaries": 1,
+    "inputTokens": 16504,
+    "outputTokens": 136,
+    "aiUnits": 0.2131,
+    "estimatedCredits": 0.1718,
+    "unknownUsageCalls": 0,
+    "models": [
+      "gpt-6-luna"
+    ]
+  }
+]
